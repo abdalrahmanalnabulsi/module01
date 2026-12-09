@@ -1,0 +1,43 @@
+| Action                                                     | Owner                         | Deadline                         |
+|------------------------------------------------------------|-------------------------------|----------------------------------|
+| Schedule and hold a reassurance call with Helena Brandt;   | You (Project Manager)         | In the next few days             |
+| give a firm answer on quantities (1,500 units for launch,  |                               | (immediately)                    |
+| with an optional separate delivery of 300 units one week   |                               |                                  |
+| post-launch).                                              |                               |                                  |
+|------------------------------------------------------------|-------------------------------|----------------------------------|
+| Confirm the exact number of globes (1,500 vs. 1,800) with  | You (Project Manager)         | Within 4 days (6 days from       |
+| Aiko Nguyen so the carrier slot isn't lost.                |                               | email [11] sent 2 days ago)      |
+|------------------------------------------------------------|-------------------------------|----------------------------------|
+| Send an AUBE status update to Marek Nowak (current status, | You (Project Manager)         | Before 9:00 AM in 2 days         |
+| risks, and recommendations) ahead of the Management        |                               | (3 days from email [17] sent     |
+| Committee.                                                 |                               | yesterday)                       |
+|------------------------------------------------------------|-------------------------------|----------------------------------|
+| Confirm to Sofia Reyes when the updated packaging files    | You (Project Manager)         | Immediately (replying to         |
+| are needed and whether Helena Brandt must approve them     |                               | yesterday's email [16])          |
+| before printing.                                           |                               |                                  |
+|------------------------------------------------------------|-------------------------------|----------------------------------|
+| Send 3D renders of the 3 lamps in matt brass to Helena     | Sofia Reyes                   | Within 3 days (5 days from       |
+| Brandt.                                                    |                               | email [13] sent 2 days ago)      |
+|------------------------------------------------------------|-------------------------------|----------------------------------|
+| Update the AUBE packaging design with Bazar Betelgeuse's   | Sofia Reyes                   | TBD (once deadline and approval  |
+| new logo (guidelines provided).                            |                               | process are confirmed by You)    |
+|------------------------------------------------------------|-------------------------------|----------------------------------|
+| Produce 3 prototypes in the matt brass finish.             | Thomas Petit                  | In 9 days (10 days from email    |
+|                                                            |                               | [15] sent yesterday)             |
+|------------------------------------------------------------|-------------------------------|----------------------------------|
+| Book carrier transport for the glass globe delivery        | Aiko Nguyen                   | Within 4 days (6 days from       |
+| (once quantity is confirmed).                              |                               | email [11] sent 2 days ago)      |
+|------------------------------------------------------------|-------------------------------|----------------------------------|
+| Deliver the initial batch of 1,500 glass globes to Lumio's | Kofi Mensah                   | In 21 days (23 days from email   |
+| Light City site.                                           | (Santraginus Glass)           | [8] sent 2 days ago)             |
+|------------------------------------------------------------|-------------------------------|----------------------------------|
+| Deliver the 300 extra glass globes (if client approves     | Kofi Mensah                   | In 28 days (1 week after the     |
+| split delivery).                                           | (Santraginus Glass)           | first delivery in 21 days)       |
+|------------------------------------------------------------|-------------------------------|----------------------------------|
+| Assemble the 1,500 AUBE lamps (2 weeks) and transport them | Thomas Petit & Aiko Nguyen    | Completed before launch in 42    |
+| to Bazar Betelgeuse warehouses (3 days).                   |                               | days (45 days from email [7]     |
+|                                                            |                               | sent 3 days ago)                 |
+|------------------------------------------------------------|-------------------------------|----------------------------------|
+| Deliver the 300 additional lamps (if split delivery is     | Thomas Petit & Aiko Nguyen    | 1 week after the launch          |
+| agreed with client).                                       |                               | (in ~49 days)                    |
+|------------------------------------------------------------|-------------------------------|----------------------------------|

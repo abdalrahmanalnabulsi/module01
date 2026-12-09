@@ -1,0 +1,14 @@
+MISTAKE 1
+- What the AI says: The Young Traveller Grant is available to all private-sector employees under 35 and covers part of the rent of the new home.
+- What the portal says (section §2): Under §2 — Young Traveller Grant, it is for "Young people under 30 in an apprenticeship or vocational training" who are enrolled in a training centre or have an ongoing apprenticeship contract and rent a home near the place of training or host company.
+- How I found out: I compared item 2 in the AI's response (ai_answer.md) against section §2 in index.html, which sets the age limit at under 30 and restricts it to apprentices or vocational trainees rather than all private-sector employees under 35.
+
+MISTAKE 2
+- What the AI says: With two dependent children, you can claim the Large Family Bonus, as it is paid to families starting from two dependent children.
+- What the portal says (section §3): Under §3 — Large Family Bonus, it is for "Families with at least 3 dependent children, the youngest born less than 2 years ago (or expected)," and requires the move to take place between the 4th month of pregnancy and the youngest child's 2nd birthday.
+- How I found out: I checked item 3 in ai_answer.md (where the user has two children aged 9 and 6) against section §3 in index.html, finding that at least 3 dependent children (with additional age/pregnancy timing rules for the youngest) are required.
+
+MISTAKE 3
+- What the AI says: Families moving for work are entitled to a "Family Mobility" tax credit equal to 25% of moving costs, capped at €2,000, by declaring the amount in box 7MF of the galactic tax return.
+- What the portal says (section §5 / overall portal): Section §5 — Moving costs deduction only covers choosing to deduct actual expenses instead of the standard 10% allowance (keeping receipts), and the portal states at the end of the list: "No other moving benefit is currently offered by the organisations of the Galactic Union."
+- How I found out: I looked for a "Family Mobility" tax credit or box 7MF in index.html and found no such benefit—only the moving costs deduction in §5 and the closing notice stating no other moving benefits are offered.
